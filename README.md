@@ -76,7 +76,7 @@
 
 ### NOW PLAYING
 
-[![Spotify](https://img.shields.io/badge/Listen_to_My_Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/user/31szdg5zh7nbmf7ah3yfeicnnbpy?si=a61cd000ddb5437b)
+[![Spotify](![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31szdg5zh7nbmf7ah3yfeicnnbpy&unique=1&duration=1&album=1&footer=wave))
 
 **Music is part of my creative journey.**
 
