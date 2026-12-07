@@ -137,13 +137,20 @@ I enjoy exploring different fields, learning new skills, experimenting with idea
 
 ---
 
-## 🏆 GITHUB TROPHIES
+
+## 🏆 GITHUB ACHIEVEMENTS
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=euricooo&theme=onestar&no-frame=true&no-bg=true&column=7" width="100%" />
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/euricooo)
+[![Repositories](https://img.shields.io/badge/Explore-Repositories-6366F1?style=for-the-badge&logo=github)](https://github.com/euricooo?tab=repositories)
+
+**Every contribution is a step forward.**
+
+Keep coding, keep creating, and keep improving!
 
 </div>
+
 
 ---
 
