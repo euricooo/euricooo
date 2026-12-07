@@ -1,20 +1,18 @@
-<!--
-  ==========================================
-  EURICOO - GITHUB PROFILE README
-  GitHub: https://github.com/euricoo
-  ==========================================
--->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:312E81,100:6366F1&height=220&section=header&text=EURICOO&fontSize=75&fontColor=FFFFFF&fontAlignY=38&desc=Creative%20Technologist%20%7C%20Digital%20Creator&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,40:1E1B4B,100:6366F1&height=230&section=header&text=EURICOOO&fontSize=76&fontColor=FFFFFF&fontAlignY=38&desc=CREATIVE%20TECHNOLOGIST%20%7C%20DIGITAL%20EXPLORER&descAlignY=58&descSize=14&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Creative+Mind+%7C+Technical+Passion;Building+Ideas+Into+Reality;Explore.+Create.+Innovate." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Exploring+Technology+%26+Creativity;Capturing+Moments%2C+Creating+Stories;Turning+Ideas+Into+Reality." />
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-09090B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/euricoo)
-[![Profile Views](https://komarev.com/ghpvc/?username=euricoo&style=for-the-badge&color=6366F1&label=PROFILE+VIEWS)](https://github.com/euricoo)
+<a href="https://github.com/euricooo">
+<img src="https://img.shields.io/badge/GitHub-09090B?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://github.com/euricooo?tab=repositories">
+<img src="https://img.shields.io/badge/Repositories-1E1B4B?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=euricooo&style=for-the-badge&color=6366F1&label=PROFILE+VIEWS" />
 
 </div>
 
@@ -22,32 +20,73 @@
 
 ## 👋 ABOUT ME
 
-Hello! I'm **Eurico**, also known as **Euricoo**.
+<img align="right" width="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=euricooo&layout=donut&theme=tokyonight&hide_border=true&bg_color=09090B" />
 
-I'm a creative individual passionate about technology, digital creativity, visual storytelling, and continuous learning.
+Hello! I'm **Eurico**, also known as **Euricooo**.
 
-I enjoy exploring different fields, experimenting with new ideas, and transforming creativity into meaningful digital experiences.
+I'm a creative individual with a strong interest in technology, digital creativity, photography, and visual storytelling.
 
-- 💻 Interested in technology and digital innovation.
-- 📸 Passionate about photography and visual storytelling.
-- 🎬 Exploring videography and cinematography.
-- 🎨 Interested in photo editing and color grading.
-- 🌐 Learning about computer networking.
-- 🚀 Always exploring new possibilities.
+I enjoy exploring different fields, learning new skills, experimenting with ideas, and creating meaningful digital experiences.
 
-> "Creativity is intelligence having fun."
+**A little about me:**
+
+- 📸 Photography & Visual Storytelling
+- 🎬 Videography & Cinematography
+- 🎨 Photo Editing & Color Grading
+- 💻 Technology & Computer Networking
+- 🌐 Digital Exploration
+- 🎮 Gaming & Digital Entertainment
+- 🏔️ Hiking, Traveling & Nature Exploration
+- 🚀 Always learning and improving
+
+<br clear="right"/>
+
+> "Explore more. Create better. Never stop learning."
 
 ---
 
-## 🛠️ TECHNOLOGIES & TOOLS
+## 🧭 WHAT I DO
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📷 Visual Creation
+
+- Photography
+- Videography
+- Cinematography
+- Photo Editing
+- Color Grading
+- Typography
+
+</td>
+<td width="50%" valign="top">
+
+### 💻 Technology & Exploration
+
+- Computer Networking
+- Technology Exploration
+- Gaming
+- Digital Innovation
+- Hiking
+- Traveling & Nature Exploration
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ TECH STACK & TOOLS
 
 <div align="center">
 
-### Development
+### Development & Technology
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode,linux" />
 
-### Creative Tools
+### Creative & Design
 
 <img src="https://skillicons.dev/icons?i=ps,pr,ae,figma" />
 
@@ -59,20 +98,14 @@ I enjoy exploring different fields, experimenting with new ideas, and transformi
 
 <div align="center">
 
-| Category | Interests |
-|:---:|:---|
-| 📷 | Photography |
-| 🎥 | Videography |
-| 🎬 | Cinematography |
-| 🖼️ | Photo Editing |
-| 🎨 | Color Grading |
-| 🌐 | Computer Networking |
-| ✍️ | Typography |
-| 🎮 | Gaming |
-| 🏔️ | Hiking |
-| ✈️ | Traveling |
-| 🌿 | Nature Exploration |
-| ⚡ | Technology Exploration |
+| # | Interest | # | Interest |
+|:---:|:---|:---:|:---|
+| 01 | 📷 Photography | 07 | ✍️ Typography |
+| 02 | 🎥 Videography | 08 | 🎮 Gaming |
+| 03 | 🎬 Cinematography | 09 | 🏔️ Hiking |
+| 04 | 🖼️ Photo Editing | 10 | ✈️ Traveling |
+| 05 | 🎨 Color Grading | 11 | 🌿 Nature Exploration |
+| 06 | 🌐 Computer Networking | 12 | ⚡ Technology Exploration |
 
 </div>
 
@@ -82,13 +115,13 @@ I enjoy exploring different fields, experimenting with new ideas, and transformi
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=euricoo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=09090B&title_color=818CF8&icon_color=818CF8&text_color=FFFFFF&include_all_commits=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=euricooo&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=09090B&title_color=818CF8&icon_color=818CF8&text_color=FFFFFF" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=euricoo&layout=compact&theme=tokyonight&hide_border=true&bg_color=09090B&title_color=818CF8&text_color=FFFFFF" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=euricooo&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=09090B&title_color=818CF8&text_color=FFFFFF" />
 
-<br/>
+<br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=euricoo&theme=tokyonight&hide_border=true&background=09090B&ring=818CF8&fire=6366F1&currStreakLabel=818CF8" />
+<img width="75%" src="https://streak-stats.demolab.com?user=euricooo&theme=tokyonight&hide_border=true&background=09090B&ring=818CF8&fire=6366F1&currStreakLabel=818CF8" />
 
 </div>
 
@@ -98,7 +131,7 @@ I enjoy exploring different fields, experimenting with new ideas, and transformi
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=euricoo&bg_color=09090B&color=818CF8&line=6366F1&point=FFFFFF&area=true&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=euricooo&bg_color=09090B&color=818CF8&line=6366F1&point=FFFFFF&area=true&hide_border=true&custom_title=EURICOOO%20CONTRIBUTION%20GRAPH" width="100%" />
 
 </div>
 
@@ -108,9 +141,29 @@ I enjoy exploring different fields, experimenting with new ideas, and transformi
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=euricoo&theme=onestar&no-frame=true&no-bg=true&column=7" width="100%" />
+<img src="https://github-profile-trophy.vercel.app/?username=euricooo&theme=onestar&no-frame=true&no-bg=true&column=7" width="100%" />
 
 </div>
+
+---
+
+## 🚀 FEATURED PROJECTS
+
+<div align="center">
+
+<a href="https://github.com/euricooo?tab=repositories">
+<img src="https://img.shields.io/badge/Explore%20My%20Repositories-6366F1?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+<!--
+When you have projects, add them here:
+
+<a href="YOUR_PROJECT_URL">
+  <img src="YOUR_PROJECT_IMAGE" width="100%" />
+</a>
+-->
 
 ---
 
@@ -118,21 +171,31 @@ I enjoy exploring different fields, experimenting with new ideas, and transformi
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/euricoo/euricoo/output/github-contribution-grid-snake-dark.svg" width="100%" />
+<img src="https://raw.githubusercontent.com/euricooo/euricooo/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
 
 </div>
 
 ---
 
-## 🤝 CONNECT WITH ME
+## 🌐 CONNECT WITH ME
 
 <div align="center">
 
-<a href="https://github.com/euricoo">
-<img src="https://img.shields.io/badge/GitHub-09090B?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/euricooo">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<!-- Tambahkan media sosial milikmu di sini -->
+<a href="https://instagram.com/YOUR_INSTAGRAM">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+
+<a href="https://linkedin.com/in/YOUR_LINKEDIN">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:YOUR_EMAIL@example.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
 </div>
 
@@ -140,10 +203,12 @@ I enjoy exploring different fields, experimenting with new ideas, and transformi
 
 <div align="center">
 
-### ✨ THANK YOU FOR VISITING!
+### THANK YOU FOR VISITING!
 
-*Exploring ideas, creating experiences, and building the future.*
+**Exploring Ideas • Creating Experiences • Building Possibilities**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:312E81,100:09090B&height=120&section=footer" width="100%" />
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:312E81,100:09090B&height=130&section=footer" width="100%" />
 
 </div>
