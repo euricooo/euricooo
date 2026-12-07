@@ -230,17 +230,11 @@ I enjoy exploring technology, developing digital solutions, and creating visual 
 
 \<div align="center">
 
-\<a href="[https://github.com/euricooo](https://github.com/euricooo)">
-\<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
+\<a href="[https://github.com/euricooo](https://github.com/euricooo)"> \<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
 
-\<a href="[https://open.spotify.com/user/31szdg5zh7nbmf7ah3yfeicnnbpy](https://open.spotify.com/user/31szdg5zh7nbmf7ah3yfeicnnbpy)">
-\<img src="[https://img.shields.io/badge/SPOTIFY-1DB954?style=for-the-badge&logo=spotify&logoColor=white](https://img.shields.io/badge/SPOTIFY-1DB954?style=for-the-badge\&logo=spotify\&logoColor=white)" />
-\</a>
+\<a href="[https://open.spotify.com/user/31szdg5zh7nbmf7ah3yfeicnnbpy](https://open.spotify.com/user/31szdg5zh7nbmf7ah3yfeicnnbpy)"> \<img src="[https://img.shields.io/badge/SPOTIFY-1DB954?style=for-the-badge&logo=spotify&logoColor=white](https://img.shields.io/badge/SPOTIFY-1DB954?style=for-the-badge\&logo=spotify\&logoColor=white)" /> \</a>
 
-\<a href="[https://eurico.vercel.app/](https://eurico.vercel.app/)">
-\<img src="[https://img.shields.io/badge/PORTFOLIO-06B6D4?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/PORTFOLIO-06B6D4?style=for-the-badge\&logo=vercel\&logoColor=white)" />
-\</a>
+\<a href="[https://eurico.vercel.app/](https://eurico.vercel.app/)"> \<img src="[https://img.shields.io/badge/PORTFOLIO-06B6D4?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/PORTFOLIO-06B6D4?style=for-the-badge\&logo=vercel\&logoColor=white)" /> \</a>
 
 \</div>
 
