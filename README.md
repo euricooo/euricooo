@@ -141,6 +141,19 @@ I enjoy exploring different fields, learning new skills, experimenting with idea
 
 ## 🏆 GITHUB TROPHIES
 
+
+      - name: Check Token Availability
+        env:
+          PROFILE_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
+        run: |
+          if [ -z "$PROFILE_TOKEN" ]; then
+            echo "PROFILE_STATS_TOKEN is EMPTY or NOT AVAILABLE"
+            exit 1
+          else
+            echo "PROFILE_STATS_TOKEN is AVAILABLE"
+          fi
+
+
 <div align="center">
 
 <img src="./assets/trophy.svg" width="100%" alt="Euricooo GitHub Trophies" />
