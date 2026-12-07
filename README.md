@@ -1,18 +1,16 @@
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,40:1E1B4B,100:6366F1&height=230&section=header&text=EURICOOO&fontSize=76&fontColor=FFFFFF&fontAlignY=38&desc=CREATIVE%20TECHNOLOGIST%20%7C%20DIGITAL%20EXPLORER&descAlignY=58&descSize=14&animation=fadeIn" />
+# EURICOOO
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Exploring+Technology+%26+Creativity;Capturing+Moments%2C+Creating+Stories;Turning+Ideas+Into+Reality." />
+### CREATIVE TECHNOLOGIST · DIGITAL CREATOR · TECH ENTHUSIAST
 
-<br/>
+**Welcome to my digital space!**
 
-<a href="https://github.com/euricooo">
-<img src="https://img.shields.io/badge/GitHub-09090B?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://github.com/euricooo?tab=repositories">
-<img src="https://img.shields.io/badge/Repositories-1E1B4B?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=euricooo&style=for-the-badge&color=6366F1&label=PROFILE+VIEWS" />
+Exploring technology, creating experiences, and turning ideas into reality.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/euricooo)
+[![Repositories](https://img.shields.io/badge/My-Projects-6366F1?style=for-the-badge&logo=github)](https://github.com/euricooo?tab=repositories)
 
 </div>
 
@@ -20,26 +18,22 @@
 
 ## 👋 ABOUT ME
 
-<img align="right" width="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=euricooo&layout=donut&theme=tokyonight&hide_border=true&bg_color=09090B" />
-
 Hello! I'm **Eurico**, also known as **Euricooo**.
 
-I'm a creative individual with a strong interest in technology, digital creativity, photography, and visual storytelling.
+I'm a creative individual passionate about technology, digital creativity, photography, and visual storytelling.
 
 I enjoy exploring different fields, learning new skills, experimenting with ideas, and creating meaningful digital experiences.
 
-**A little about me:**
+### A little about me
 
-- 📸 Photography & Visual Storytelling
-- 🎬 Videography & Cinematography
-- 🎨 Photo Editing & Color Grading
-- 💻 Technology & Computer Networking
-- 🌐 Digital Exploration
-- 🎮 Gaming & Digital Entertainment
-- 🏔️ Hiking, Traveling & Nature Exploration
-- 🚀 Always learning and improving
-
-<br clear="right"/>
+- 💻 Interested in technology and digital innovation.
+- 📸 Passionate about photography and visual storytelling.
+- 🎬 Exploring videography and cinematography.
+- 🎨 Interested in photo editing and color grading.
+- 🌐 Exploring computer networking.
+- 🎮 Enjoying gaming and digital entertainment.
+- 🏔️ Interested in hiking, traveling, and nature exploration.
+- 🚀 Always learning and improving.
 
 > "Explore more. Create better. Never stop learning."
 
@@ -47,58 +41,44 @@ I enjoy exploring different fields, learning new skills, experimenting with idea
 
 ## 🧭 WHAT I DO
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 📷 Visual Creation
-
-- Photography
-- Videography
-- Cinematography
-- Photo Editing
-- Color Grading
-- Typography
-
-</td>
-<td width="50%" valign="top">
-
-### 💻 Technology & Exploration
-
-- Computer Networking
-- Technology Exploration
-- Gaming
-- Digital Innovation
-- Hiking
-- Traveling & Nature Exploration
-
-</td>
-</tr>
-</table>
+| Creative World | Technology World |
+|:---|:---|
+| 📷 Photography | 💻 Technology |
+| 🎥 Videography | 🌐 Computer Networking |
+| 🎬 Cinematography | ⚡ Digital Innovation |
+| 🖼️ Photo Editing | 🧑‍💻 Programming |
+| 🎨 Color Grading | 🔧 Technical Exploration |
+| ✍️ Typography | 🎮 Gaming |
 
 ---
 
-## 🛠️ TECH STACK & TOOLS
+## 🛠️ TECHNOLOGIES & TOOLS
 
-<div align="center">
+### Development
 
-### Development & Technology
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode,linux" />
+### Creative Software
 
-### Creative & Design
+![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
+![Premiere Pro](https://img.shields.io/badge/Premiere_Pro-9999FF?style=flat-square&logo=adobepremierepro&logoColor=white)
+![After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=flat-square&logo=adobeaftereffects&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=ps,pr,ae,figma" />
-
-</div>
+*Technology and software lists are editable. Keep only tools you actually use.*
 
 ---
 
 ## 🎯 MY INTERESTS
 
-<div align="center">
-
-| # | Interest | # | Interest |
+| No. | Interest | No. | Interest |
 |:---:|:---|:---:|:---|
 | 01 | 📷 Photography | 07 | ✍️ Typography |
 | 02 | 🎥 Videography | 08 | 🎮 Gaming |
@@ -107,74 +87,65 @@ I enjoy exploring different fields, learning new skills, experimenting with idea
 | 05 | 🎨 Color Grading | 11 | 🌿 Nature Exploration |
 | 06 | 🌐 Computer Networking | 12 | ⚡ Technology Exploration |
 
-</div>
-
 ---
 
-## 📊 GITHUB STATISTICS
+## 📊 GITHUB OVERVIEW
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=euricooo&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=09090B&title_color=818CF8&icon_color=818CF8&text_color=FFFFFF" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=euricooo&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=09090B&title_color=818CF8&text_color=FFFFFF" />
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=euricooo&theme=tokyonight&hide_border=true&background=09090B&ring=818CF8&fire=6366F1&currStreakLabel=818CF8" />
+<img src="./assets/overview.dark.svg" width="100%" alt="Euricooo GitHub Overview" />
 
 </div>
 
 ---
 
-
-## 📈 CONTRIBUTION ACTIVITY
+## 💻 MOST USED LANGUAGES
 
 <div align="center">
 
-<img src="./assets/contributions.dark.svg"
-     width="100%"
-     alt="EURICOOO Contribution Activity" />
+<img src="./assets/languages.dark.svg" width="100%" alt="Euricooo Programming Languages" />
 
 </div>
-
 
 ---
 
-
-## 🏆 GITHUB ACHIEVEMENTS
+## 🔥 CONTRIBUTION STREAK
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/euricooo)
-[![Repositories](https://img.shields.io/badge/Explore-Repositories-6366F1?style=for-the-badge&logo=github)](https://github.com/euricooo?tab=repositories)
-
-**Every contribution is a step forward.**
-
-Keep coding, keep creating, and keep improving!
+<img src="./assets/contributions.dark.svg" width="100%" alt="Euricooo Contribution Streak" />
 
 </div>
-
 
 ---
 
-## 🚀 FEATURED PROJECTS
+## 📈 CONTRIBUTION HISTORY
 
 <div align="center">
 
-<a href="https://github.com/euricooo?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20My%20Repositories-6366F1?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<img src="./assets/lifetime.dark.svg" width="100%" alt="Euricooo Contribution History" />
 
 </div>
 
-<!--
-When you have projects, add them here:
+---
 
-<a href="YOUR_PROJECT_URL">
-  <img src="YOUR_PROJECT_IMAGE" width="100%" />
-</a>
--->
+## 🕒 CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<img src="./assets/rhythm.dark.svg" width="100%" alt="Euricooo Contribution Activity" />
+
+</div>
+
+---
+
+## 🏆 GITHUB TROPHIES
+
+<div align="center">
+
+<img src="./assets/trophy.svg" width="100%" alt="Euricooo GitHub Trophies" />
+
+</div>
 
 ---
 
@@ -182,9 +153,30 @@ When you have projects, add them here:
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/euricooo/euricooo/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
+<img src="https://raw.githubusercontent.com/euricooo/euricooo/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Euricooo Contribution Snake" />
 
 </div>
+
+---
+
+## 🚀 FEATURED PROJECTS
+
+<div align="center">
+
+[![Repositories](https://img.shields.io/badge/Explore_All_Repositories-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/euricooo?tab=repositories)
+
+</div>
+
+<!--
+Add your actual projects here when available.
+
+Example:
+
+### Project Name
+Short description of your project.
+
+[View Project](https://github.com/euricooo/PROJECT_NAME)
+-->
 
 ---
 
@@ -192,21 +184,11 @@ When you have projects, add them here:
 
 <div align="center">
 
-<a href="https://github.com/euricooo">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/euricooo)
 
-<a href="https://instagram.com/YOUR_INSTAGRAM">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="mailto:YOUR_EMAIL@example.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/YOUR_INSTAGRAM)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@example.com)
 
 </div>
 
@@ -214,12 +196,10 @@ When you have projects, add them here:
 
 <div align="center">
 
-### THANK YOU FOR VISITING!
+### THANK YOU FOR VISITING MY PROFILE!
 
-**Exploring Ideas • Creating Experiences • Building Possibilities**
+**Explore · Create · Innovate · Repeat**
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:312E81,100:09090B&height=130&section=footer" width="100%" />
+*Made with passion by EURICOOO.*
 
 </div>
