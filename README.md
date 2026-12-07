@@ -115,15 +115,12 @@
 
 ---
 
+
 ## ⏱️ CODING ACTIVITY
 
-<div align="center">
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
 
-<a href="https://wakatime.com/@fbea063a-5f4b-4692-b3a8-78abf240df43">
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=fbea063a-5f4b-4692-b3a8-78abf240df43&theme=tokyonight&hide_border=true&layout=compact" width="100%" alt="Coding Activity" />
-</a>
-
-</div>
 
 ---
 
