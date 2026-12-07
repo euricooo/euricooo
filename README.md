@@ -122,7 +122,7 @@
 <div align="center">
 
 <a href="https://wakatime.com/">
-<img src="https://github-readme-stats.vercel.app/api/wakatime?username=YOUR_WAKATIME_USERNAME&theme=tokyonight&hide_border=true&layout=compact" width="100%" alt="Coding Activity" />
+<img src="https://github-readme-stats.vercel.app/api/wakatime?username=fbea063a-5f4b-4692-b3a8-78abf240df43&theme=tokyonight&hide_border=true&layout=compact" width="100%" alt="Coding Activity" />
 </a>
 
 </div>
