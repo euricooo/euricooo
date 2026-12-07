@@ -17,6 +17,19 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v5
 
+        
+      - name: Check Token Availability
+        env:
+          PROFILE_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
+        run: |
+          if [ -z "$PROFILE_TOKEN" ]; then
+            echo "PROFILE_STATS_TOKEN is EMPTY or NOT AVAILABLE"
+            exit 1
+          else
+            echo "PROFILE_STATS_TOKEN is AVAILABLE"
+          fi
+
+
       - name: Generate Trophy
         uses: soulteary/github-profile-trophy-action@v1
         with:
