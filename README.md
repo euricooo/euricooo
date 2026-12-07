@@ -127,13 +127,17 @@ I enjoy exploring different fields, learning new skills, experimenting with idea
 
 ---
 
+
 ## 📈 CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=euricooo&bg_color=09090B&color=818CF8&line=6366F1&point=FFFFFF&area=true&hide_border=true&custom_title=EURICOOO%20CONTRIBUTION%20GRAPH" width="100%" />
+<img src="./assets/contributions.dark.svg"
+     width="100%"
+     alt="EURICOOO Contribution Activity" />
 
 </div>
+
 
 ---
 
