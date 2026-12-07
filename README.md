@@ -1,16 +1,20 @@
-
-<div align="center">
+ <div align="center">
 
 # EURICOOO
 
 ### CREATIVE TECHNOLOGIST · DIGITAL CREATOR · TECH ENTHUSIAST
 
-**Welcome to my digital space!**
-
-Exploring technology, creating experiences, and turning ideas into reality.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=1DB954&center=true&vCenter=true&width=600&lines=Exploring+Technology.;Creating+Digital+Experiences.;Capturing+Visual+Stories.;Learning.+Building.+Creating." />
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/euricooo)
-[![Repositories](https://img.shields.io/badge/My-Projects-6366F1?style=for-the-badge&logo=github)](https://github.com/euricooo?tab=repositories)
+[![Repositories](https://img.shields.io/badge/Explore-Projects-6366F1?style=for-the-badge&logo=github)](https://github.com/euricooo?tab=repositories)
+[![Spotify](https://img.shields.io/badge/Spotify-Listen-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/)
+
+**Welcome to my digital universe!**
+
+Exploring technology, creating experiences, capturing moments, and turning ideas into reality.
+
+<img src="https://komarev.com/ghpvc/?username=euricooo&style=for-the-badge&color=1DB954&label=PROFILE+VIEWS" />
 
 </div>
 
@@ -18,92 +22,152 @@ Exploring technology, creating experiences, and turning ideas into reality.
 
 ## 👋 ABOUT ME
 
-Hello! I'm **Eurico**, also known as **Euricooo**.
+Hello! I'm **Eurico Daru Lumintang**, also known as **Euricooo**.
 
-I'm a creative individual passionate about technology, digital creativity, photography, and visual storytelling.
+I'm an Informatics student, technology enthusiast, and digital creator with interests across technology and visual creativity.
 
-I enjoy exploring different fields, learning new skills, experimenting with ideas, and creating meaningful digital experiences.
+I enjoy exploring different fields, experimenting with ideas, developing digital projects, and expressing creativity through photography, cinematography, and design.
+
+My interests combine two different worlds:
+
+- 💻 **Technology:** Programming, computer networking, databases, Linux, and information systems.
+- 🎨 **Creativity:** Photography, videography, cinematography, visual editing, typography, and color grading.
 
 ### A little about me
 
-- 💻 Interested in technology and digital innovation.
-- 📸 Passionate about photography and visual storytelling.
-- 🎬 Exploring videography and cinematography.
-- 🎨 Interested in photo editing and color grading.
-- 🌐 Exploring computer networking.
-- 🎮 Enjoying gaming and digital entertainment.
+- 🎓 Informatics Student
+- 🌐 Exploring computer networking and infrastructure.
+- 💻 Learning web development and information systems.
+- 🔐 Exploring IT security and database management.
+- 🐧 Experimenting with Linux environments.
+- 📸 Capturing moments through photography.
+- 🎬 Exploring cinematography and visual storytelling.
+- 🎨 Creating visual designs and experimenting with color grading.
+- 🎮 Gaming enthusiast.
 - 🏔️ Interested in hiking, traveling, and nature exploration.
-- 🚀 Always learning and improving.
+- 🚀 Always learning, experimenting, and improving.
 
 > "Explore more. Create better. Never stop learning."
 
 ---
 
-## 🧭 WHAT I DO
+## 🧭 MY DIGITAL WORLD
 
-| Creative World | Technology World |
-|:---|:---|
-| 📷 Photography | 💻 Technology |
-| 🎥 Videography | 🌐 Computer Networking |
-| 🎬 Cinematography | ⚡ Digital Innovation |
-| 🖼️ Photo Editing | 🧑‍💻 Programming |
-| 🎨 Color Grading | 🔧 Technical Exploration |
-| ✍️ Typography | 🎮 Gaming |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🎨 CREATIVE WORLD
+
+- 📷 Photography
+- 🎥 Videography
+- 🎬 Cinematography
+- 🖼️ Photo Editing
+- 🎨 Color Grading
+- ✍️ Typography
+- 🖌️ Graphic Design
+- 🎞️ Visual Storytelling
+
+</td>
+<td width="50%" valign="top">
+
+### 💻 TECHNOLOGY WORLD
+
+- 🌐 Computer Networking
+- 🧑‍💻 Web Development
+- 🗄️ Database Management
+- 🐧 Linux Administration
+- 🔐 IT Security
+- ⚙️ Information Systems
+- ☁️ Cloud Computing
+- 🔧 Technical Exploration
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🛠️ TECHNOLOGIES & TOOLS
 
-### Development
+### 💻 Programming & Development
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-### Creative Software
+### 🗄️ Database & Backend
 
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
-![Premiere Pro](https://img.shields.io/badge/Premiere_Pro-9999FF?style=flat-square&logo=adobepremierepro&logoColor=white)
-![After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=flat-square&logo=adobeaftereffects&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-*Technology and software lists are editable. Keep only tools you actually use.*
+### 🌐 Networking & Infrastructure
+
+![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+
+### 🔧 Development Tools & Platforms
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+### 🎨 Creative & Visual Software
+
+![Adobe Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
+![Lightroom](https://img.shields.io/badge/Lightroom-31A8FF?style=for-the-badge&logo=adobelightroom&logoColor=white)
+![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white)
+![CapCut](https://img.shields.io/badge/CapCut-000000?style=for-the-badge&logo=capcut&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+![Picsart](https://img.shields.io/badge/Picsart-000000?style=for-the-badge&logo=picsart&logoColor=white)
+
+### 📱 Photography & Mobile Creation
+
+- Blackmagic Camera
+- Snapseed
+- Fomz
+- Lightroom Mobile
+- Mobile Photography
+- Mobile Videography
+- Color Grading
+- Visual Composition
 
 ---
 
 ## 🎯 MY INTERESTS
 
-| No. | Interest | No. | Interest |
-|:---:|:---|:---:|:---|
-| 01 | 📷 Photography | 07 | ✍️ Typography |
-| 02 | 🎥 Videography | 08 | 🎮 Gaming |
-| 03 | 🎬 Cinematography | 09 | 🏔️ Hiking |
-| 04 | 🖼️ Photo Editing | 10 | ✈️ Traveling |
-| 05 | 🎨 Color Grading | 11 | 🌿 Nature Exploration |
-| 06 | 🌐 Computer Networking | 12 | ⚡ Technology Exploration |
+| Category | Interests |
+|:---|:---|
+| 📸 Photography | Mobile Photography, Composition, Editing |
+| 🎬 Videography | Cinematography, Camera Movement, Storytelling |
+| 🎨 Design | Typography, Graphic Design, Color Theory |
+| 💻 Technology | Programming, IT Infrastructure, Innovation |
+| 🌐 Networking | Fiber Optics, Routing, Network Infrastructure |
+| 🔐 Security | Database Security, Cybersecurity |
+| 🐧 Operating Systems | Linux, Debian, Ubuntu, Kali Linux |
+| 🎮 Entertainment | Gaming, Digital Media |
+| 🏔️ Lifestyle | Hiking, Traveling, Nature Exploration |
 
 ---
 
-## 📊 GITHUB OVERVIEW
+## 📊 GITHUB ANALYTICS
 
 <div align="center">
 
-<img src="./assets/overview.dark.svg" width="100%" alt="Euricooo GitHub Overview" />
+<img src="https://github-readme-stats.vercel.app/api?username=euricooo&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" width="100%" />
 
-</div>
-
----
-
-## 💻 MOST USED LANGUAGES
-
-<div align="center">
-
-<img src="./assets/languages.dark.svg" width="100%" alt="Euricooo Programming Languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=euricooo&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" width="100%" />
 
 </div>
 
@@ -113,27 +177,17 @@ I enjoy exploring different fields, learning new skills, experimenting with idea
 
 <div align="center">
 
-<img src="./assets/contributions.dark.svg" width="100%" alt="Euricooo Contribution Streak" />
+<img src="https://streak-stats.demolab.com?user=euricooo&theme=tokyonight&hide_border=true" width="100%" />
 
 </div>
 
 ---
 
-## 📈 CONTRIBUTION HISTORY
+## 📈 CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-<img src="./assets/lifetime.dark.svg" width="100%" alt="Euricooo Contribution History" />
-
-</div>
-
----
-
-## 🕒 CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img src="./assets/rhythm.dark.svg" width="100%" alt="Euricooo Contribution Activity" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=euricooo&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
 </div>
 
@@ -153,7 +207,27 @@ I enjoy exploring different fields, learning new skills, experimenting with idea
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/euricooo/euricooo/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Euricooo Contribution Snake" />
+<img src="https://raw.githubusercontent.com/euricooo/euricooo/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
+
+</div>
+
+---
+
+## 🎧 SPOTIFY CORNER
+
+**Currently listening to music while exploring, creating, and building something new.**
+
+<div align="center">
+
+### 🎵 NOW PLAYING
+
+<!-- Replace YOUR_SPOTIFY_USER_ID with your actual Spotify user ID -->
+
+<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31szdg5zh7nbmf7ah3yfeicnnbpy&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&bar_color=1DB954&bar_color_cover=false" width="100%" alt="Spotify Currently Playing" />
+
+### 🎧 MY SPOTIFY
+
+[![Spotify](https://img.shields.io/badge/Listen_on_Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/)
 
 </div>
 
@@ -163,20 +237,24 @@ I enjoy exploring different fields, learning new skills, experimenting with idea
 
 <div align="center">
 
-[![Repositories](https://img.shields.io/badge/Explore_All_Repositories-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/euricooo?tab=repositories)
+[![Repositories](https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/euricooo?tab=repositories)
 
 </div>
 
-<!--
-Add your actual projects here when available.
+### 💻 Development & Information Systems
 
-Example:
+| Project | Description |
+|:---|:---|
+| NetTrack | WiFi Installation Management Information System |
+| SIKBD | Database Security Information System |
+| Personal Portfolio | Personal Website and Creative Showcase |
 
-### Project Name
-Short description of your project.
+### 🎨 Creative Projects
 
-[View Project](https://github.com/euricooo/PROJECT_NAME)
--->
+- Photography Collections
+- Cinematography Projects
+- Visual Editing & Design
+- Typography & Poster Design
 
 ---
 
@@ -185,9 +263,9 @@ Short description of your project.
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/euricooo)
-
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/YOUR_INSTAGRAM)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
+[![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@example.com)
 
 </div>
@@ -196,9 +274,11 @@ Short description of your project.
 
 <div align="center">
 
-### THANK YOU FOR VISITING MY PROFILE!
+### THANK YOU FOR VISITING MY DIGITAL SPACE!
 
-**Explore · Create · Innovate · Repeat**
+**EXPLORE · CREATE · INNOVATE · CAPTURE · REPEAT**
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=1DB954&center=true&vCenter=true&width=500&lines=Stay+Curious.;Keep+Creating.;Never+Stop+Exploring." />
 
 *Made with passion by EURICOOO.*
 
