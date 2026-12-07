@@ -4,42 +4,34 @@ name: Generate GitHub Trophies
 on:
   schedule:
     - cron: "15 0 * * *"
-
   workflow_dispatch:
 
 permissions:
   contents: write
-
-concurrency:
-  group: github-trophies
-  cancel-in-progress: false
 
 jobs:
   generate:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout Repository
-        uses: actions/checkout@v4
+      - name: Checkout
+        uses: actions/checkout@v5
 
-      - name: Create Assets Folder
-        run: mkdir -p assets
-
-      - name: Generate Trophy SVG
+      - name: Generate Trophy
         uses: soulteary/github-profile-trophy-action@v1
         with:
-          options: 'username=euricooo&theme=tokyonight&column=7&margin-w=15&margin-h=15&no-frame=true&no-bg=true'
+          options: 'username=euricooo&theme=onestar&column=7&margin-w=15&margin-h=15&no-frame=true&no-bg=true'
           path: assets/trophy.svg
-          token: ${{ secrets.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 }}
+          token: ${{ secrets.PROFILE_STATS_TOKEN }}
 
       - name: Commit Trophy
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
           git add assets/trophy.svg
-
           if ! git diff --cached --quiet; then
-            git commit -m "chore: update GitHub trophies"
+            git commit -m "Update GitHub Trophy"
             git push
+          else
+            echo "No changes detected"
           fi
