@@ -1,17 +1,36 @@
-## 🌌 GITHUB PROFILE DASHBOARD
+# 🌌 GITHUB PROFILE DASHBOARD
 
 <div align="center">
 
 <!-- ANIMATED HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:06b6d4&height=160&section=header&text=EURICOOO&fontSize=55&fontColor=ffffff&fontAlignY=40&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:06b6d4&height=180&section=header&text=EURICOOO&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=EXPLORE%20%7C%20CREATE%20%7C%20INNOVATE&descAlignY=60&descSize=15" />
 
 <!-- ANIMATED TYPING -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&width=650&lines=CREATIVE+TECHNOLOGIST;DIGITAL+CREATOR;TECH+ENTHUSIAST;PHOTOGRAPHY+%26+CINEMATOGRAPHY;EXPLORING.+CREATING.+INNOVATING." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&width=700&lines=CREATIVE+TECHNOLOGIST;DIGITAL+CREATOR;TECH+ENTHUSIAST;PHOTOGRAPHY+%26+CINEMATOGRAPHY;EXPLORING.+CREATING.+INNOVATING." />
+
+<br/>
 
 <!-- PROFILE BADGES -->
 <img src="https://komarev.com/ghpvc/?username=euricooo&style=for-the-badge&color=6366f1&label=PROFILE+VIEWS" />
 <img src="https://img.shields.io/github/followers/euricooo?style=for-the-badge&logo=github&color=181717&label=FOLLOWERS" />
 <img src="https://img.shields.io/github/stars/euricooo?style=for-the-badge&logo=github&color=yellow&label=TOTAL+STARS" />
+<img src="https://img.shields.io/github/last-commit/euricooo/euricooo?style=for-the-badge&logo=github&color=06b6d4&label=LAST+UPDATE" />
+
+<br/><br/>
+
+**TECHNOLOGY · CREATIVITY · CONTINUOUS LEARNING**
+
+</div>
+
+---
+
+## 🧬 ABOUT MY DIGITAL WORLD
+
+<div align="center">
+
+*Where technology meets creativity.*
+
+I enjoy exploring technology, developing digital solutions, and creating visual experiences through photography, cinematography, design, and code.
 
 </div>
 
@@ -21,7 +40,7 @@
 
 <div align="center">
 
-<img src="./assets/overview.dark.svg" width="100%" alt="Euricooo GitHub Overview" />
+<img src="./assets/overview.dark.svg" width="100%" alt="GitHub Overview" />
 
 </div>
 
@@ -31,7 +50,7 @@
 
 <div align="center">
 
-<img src="./assets/languages.dark.svg" width="100%" alt="Euricooo Programming Languages" />
+<img src="./assets/languages.dark.svg" width="100%" alt="Most Used Programming Languages" />
 
 </div>
 
@@ -41,7 +60,7 @@
 
 <div align="center">
 
-<img src="./assets/contributions.dark.svg" width="100%" alt="Euricooo Contribution Streak" />
+<img src="./assets/contributions.dark.svg" width="100%" alt="Contribution Streak" />
 
 </div>
 
@@ -51,7 +70,7 @@
 
 <div align="center">
 
-<img src="./assets/lifetime.dark.svg" width="100%" alt="Euricooo Contribution History" />
+<img src="./assets/lifetime.dark.svg" width="100%" alt="Contribution History" />
 
 </div>
 
@@ -61,7 +80,7 @@
 
 <div align="center">
 
-<img src="./assets/rhythm.dark.svg" width="100%" alt="Euricooo Contribution Activity" />
+<img src="./assets/rhythm.dark.svg" width="100%" alt="Contribution Activity" />
 
 </div>
 
@@ -71,7 +90,7 @@
 
 <div align="center">
 
-<img src="./assets/trophy.svg" width="100%" alt="Euricooo GitHub Trophies" />
+<img src="./assets/trophy.svg" width="100%" alt="GitHub Trophies" />
 
 </div>
 
@@ -81,7 +100,43 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/euricooo/euricooo/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Euricooo Contribution Snake" />
+<img src="https://raw.githubusercontent.com/euricooo/euricooo/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
+
+</div>
+
+---
+
+## ⚡ TECHNOLOGY & TOOLS
+
+<div align="center">
+
+### PROGRAMMING & DEVELOPMENT
+
+<img src="https://skillicons.dev/icons?i=html,css,js,python,php,mysql,mongodb,supabase&theme=dark" />
+
+### SYSTEMS & NETWORKING
+
+<img src="https://skillicons.dev/icons?i=linux,debian,ubuntu,kali,bash,git,github,vscode&theme=dark" />
+
+### CREATIVE & DESIGN
+
+<img src="https://skillicons.dev/icons?i=ps,figma,ai,pr,ae&theme=dark" />
+
+<br/>
+
+<sub>Exploring tools, technologies, and creative workflows.</sub>
+
+</div>
+
+---
+
+## ⏱️ CODING ACTIVITY
+
+<div align="center">
+
+<!--START_SECTION:waka-->
+
+<!--END_SECTION:waka-->
 
 </div>
 
@@ -93,11 +148,15 @@
 
 ### 🟢 RECENTLY PLAYED / NOW PLAYING
 
-<img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31szdg5zh7nbmf7ah3yfeicnnbpy&unique=1&duration=1&album=1&footer=wave" width="100%" alt="Euricooo Spotify Music Player" />
+<img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31szdg5zh7nbmf7ah3yfeicnnbpy&unique=1&duration=1&album=1&footer=wave" width="100%" alt="Spotify Recently Played" />
 
-[![Spotify](https://img.shields.io/badge/LISTEN_ON_SPOTIFY-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/user/31szdg5zh7nbmf7ah3yfeicnnbpy)
+<br/>
 
 *Music is part of my creative journey.*
+
+<a href="https://open.spotify.com/user/31szdg5zh7nbmf7ah3yfeicnnbpy">
+<img src="https://img.shields.io/badge/OPEN_SPOTIFY-1DB954?style=for-the-badge&logo=spotify&logoColor=white" />
+</a>
 
 </div>
 
@@ -115,32 +174,20 @@
 
 ---
 
-
-## ⏱️ CODING ACTIVITY
-
-<!--START_SECTION:waka-->
-
-```txt
-From: 29 November 2026 - To: 06 December 2026
-
-Total Time: 0 secs
-
-No activity tracked
-```
-
-<!--END_SECTION:waka-->
-
-
----
-
-## 📌 FEATURED REPOSITORIES
+## 📌 GITHUB HIGHLIGHTS
 
 <div align="center">
 
 <a href="https://github.com/euricooo?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-6366F1?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-<img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-6366F1?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://github.com/euricooo?tab=projects">
+<img src="https://img.shields.io/badge/MY_PROJECTS-06B6D4?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
+<a href="https://github.com/euricooo?tab=stars">
+<img src="https://img.shields.io/badge/STARRED_REPOSITORIES-F59E0B?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
@@ -151,8 +198,13 @@ No activity tracked
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/euricooo)
-[![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/user/31szdg5zh7nbmf7ah3yfeicnnbpy)
+<a href="https://github.com/euricooo">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://open.spotify.com/user/31szdg5zh7nbmf7ah3yfeicnnbpy">
+<img src="https://img.shields.io/badge/SPOTIFY-1DB954?style=for-the-badge&logo=spotify&logoColor=white" />
+</a>
 
 </div>
 
@@ -171,12 +223,14 @@ No activity tracked
 <div align="center">
 
 <!-- ANIMATED FOOTER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:312e81,100:0f172a&height=130&section=footer&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:312e81,100:0f172a&height=150&section=footer&animation=fadeIn" />
 
 ### THANK YOU FOR VISITING EURICOOO!
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=450&lines=EXPLORE.;CREATE.;INNOVATE.;REPEAT." />
 
 **Made with passion by EURICOOO.**
+
+<sub>© EURICOOO · Keep learning, keep creating.</sub>
 
 </div>
