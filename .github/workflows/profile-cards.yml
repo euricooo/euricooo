@@ -1,0 +1,34 @@
+
+name: Generate GitHub Profile Cards
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Generate Profile Cards
+        uses: seijikohara/profile-cards-action@v1
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: euricooo
+          cards: overview,contributions,lifetime,rhythm,languages
+          output-dir: assets
+          themes: dark
+          palette: purple
+          commit: true
