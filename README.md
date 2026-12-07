@@ -76,7 +76,7 @@
 
 ### NOW PLAYING
 
-[Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31szdg5zh7nbmf7ah3yfeicnnbpy&unique=1&duration=1&album=1&footer=wave)
+![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31szdg5zh7nbmf7ah3yfeicnnbpy&unique=1&duration=1&album=1&footer=wave)
 
 **Music is part of my creative journey.**
 
