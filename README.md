@@ -151,11 +151,12 @@ CREATIVE & DESIGN
 <!--START_SECTION:waka-->
 
 ```txt
-From: 29 November 2026 - To: 06 December 2026
+From: 30 November 2026 - To: 07 December 2026
 
-Total Time: 0 secs
+Total Time: 38 mins
 
-No activity tracked
+JavaScript   26 mins               █████████████████░░░░░░░░   67.48 %
+HTML         12 mins               ████████░░░░░░░░░░░░░░░░░   32.52 %
 ```
 
 <!--END_SECTION:waka-->
