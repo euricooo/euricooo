@@ -6,14 +6,6 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:06b6d4&height=180&section=header&text=EURICOOO&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=EXPLORE%20%7C%20CREATE%20%7C%20INNOVATE&descAlignY=60&descSize=15" />
 
-<!-- GO YOUN-JUNG PHOTO -->
-
-<br/>
-
-<img src="./assets/gyj.jpg" width="280" alt="Go Youn-jung" />
-
-<br/><br/>
-
 <!-- ANIMATED TYPING -->
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&width=700&lines=CREATIVE+TECHNOLOGIST;DIGITAL+CREATOR;TECH+ENTHUSIAST;PHOTOGRAPHY+%26+CINEMATOGRAPHY;EXPLORING.+CREATING.+INNOVATING." />
